@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_dark_premium"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="WORKOUT PLAN"
+        android:textColor="@color/text_primary"
+        android:textSize="24sp"
+        android:fontFamily="sans-serif-black"
+        android:letterSpacing="-0.02"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select muscle target — tap card for progress"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"
+        android:layout_marginBottom="24dp"
+        android:fontFamily="sans-serif-medium"/>
+
+    <!-- Summary Bar Premium -->
+    <com.google.android.material.card.MaterialCardView
+        style="@style/PremiumCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        app:strokeColor="@color/border_premium"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="20dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+                <TextView
+                    android:id="@+id/tv_total_sets"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/neon_orange"
+                    android:textSize="22sp"
+                    android:fontFamily="sans-serif-black"
+                    android:text="0"
+                    android:gravity="center"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="10sp"
+                    android:text="SETS COMPLETED"
+                    android:letterSpacing="0.1"
+                    android:fontFamily="sans-serif-bold"
+                    android:gravity="center"/>
+            </LinearLayout>
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="match_parent"
+                android:background="@color/border_premium"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+                <TextView
+                    android:id="@+id/tv_total_exercises"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary"
+                    android:textSize="22sp"
+                    android:fontFamily="sans-serif-black"
+                    android:text="0/0"
+                    android:gravity="center"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="10sp"
+                    android:text="TOTAL TASKS"
+                    android:letterSpacing="0.1"
+                    android:fontFamily="sans-serif-bold"
+                    android:gravity="center"/>
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Muscle Group Tabs -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:layout_marginBottom="16dp">
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chip_group_otot"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <com.google.android.material.chip.Chip android:id="@+id/chip_dada" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chest" style="@style/ChipStyle" android:checked="true"/>
+            <com.google.android.material.chip.Chip android:id="@+id/chip_kaki" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Legs" style="@style/ChipStyle"/>
+            <com.google.android.material.chip.Chip android:id="@+id/chip_perut" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Abs" style="@style/ChipStyle"/>
+            <com.google.android.material.chip.Chip android:id="@+id/chip_punggung" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Back" style="@style/ChipStyle"/>
+            <com.google.android.material.chip.Chip android:id="@+id/chip_bahu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Shoulder" style="@style/ChipStyle"/>
+            <com.google.android.material.chip.Chip android:id="@+id/chip_lengan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Arms" style="@style/ChipStyle"/>
+        </com.google.android.material.chip.ChipGroup>
+    </HorizontalScrollView>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_latihan"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="100dp"/>
+
+</LinearLayout>

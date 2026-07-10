@@ -1,0 +1,254 @@
+[
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_bg_set_pill.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\bg_set_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_bg_exercise_num.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\bg_exercise_num.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_bg_badge_green.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\bg_badge_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_bg_stat_card.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\bg_stat_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\layout_item_set_pill.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\item_set_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.etamotion.app-merged_res-46:/layout_item_makanan.xml.flat",
+        "source": "com.etamotion.app-main-48:/layout/item_makanan.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_app_logo.png.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_app_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\layout_fragment_lokasi.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\fragment_lokasi.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\layout_fragment_tracking.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\fragment_tracking.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\layout_item_latihan.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\item_latihan.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_bg_button_red.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\bg_button_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_bg_map.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\bg_map.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_clock.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_clock.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_bg_accent_rounded.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\bg_accent_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_check_circle.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_check_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\anim_scale_in.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\anim\\scale_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_flame.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_flame.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\layout_item_makanan.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\item_makanan.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_bg_search.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\bg_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\anim_fade_in.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\anim\\fade_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_bg_macro.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\bg_macro.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_heart_filled.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_heart_filled.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_nav_color_selector.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\nav_color_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\layout_fragment_latihan.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\fragment_latihan.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\layout_item_lokasi.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\item_lokasi.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_bg_exercise_done.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\bg_exercise_done.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\layout_item_history.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\item_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_walk.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_walk.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_bg_map_top_gradient.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\bg_map_top_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_bg_set_done.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\bg_set_done.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_stop.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_stop.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_bg_green_icon.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\bg_green_icon.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\layout_bottom_sheet_detail_lokasi.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\bottom_sheet_detail_lokasi.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_play.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_play.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_chart.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_chart.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_salad.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_salad.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_map_pin.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_map_pin.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_splash_bg.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\splash_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_heart.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_heart.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\layout_fragment_makanan.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\fragment_makanan.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_bg_bottom_sheet.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\bg_bottom_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_run.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_run.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\anim_slide_up.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\anim\\slide_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_barbell.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_barbell.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_bg_button_accent.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\bg_button_accent.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-merged_res-46:\\drawable_ic_trash.xml.flat",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\drawable\\ic_trash.xml"
+    }
+]

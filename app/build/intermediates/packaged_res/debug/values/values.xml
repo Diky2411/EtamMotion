@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FFB020</color>
+    <color name="accent_dark">#E69A00</color>
+    <color name="accent_glow">#4DFFB020</color>
+    <color name="bg_card">#121212</color>
+    <color name="bg_card2">#1A1A1A</color>
+    <color name="bg_card3">#222222</color>
+    <color name="bg_card_dark">#121212</color>
+    <color name="bg_card_elevated">#121212</color>
+    <color name="bg_dark">#000000</color>
+    <color name="bg_dark_premium">#000000</color>
+    <color name="black">#000000</color>
+    <color name="blue">#007AFF</color>
+    <color name="border_light">#2C2C2E</color>
+    <color name="border_premium">#1C1C1E</color>
+    <color name="glass_orange">#1AFFB020</color>
+    <color name="glass_white">#1AFFFFFF</color>
+    <color name="green">#34C759</color>
+    <color name="neon_blue">#007AFF</color>
+    <color name="neon_green">#34C759</color>
+    <color name="neon_orange">#FFB020</color>
+    <color name="neon_orange_glow">#4DFFB020</color>
+    <color name="neon_red">#FF3B30</color>
+    <color name="primary_orange">#FFB020</color>
+    <color name="primary_orange_dark">#E69A00</color>
+    <color name="red">#FF3B30</color>
+    <color name="text_hint">#48484A</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E8E93</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="card_padding">14dp</dimen>
+    <dimen name="card_radius">14dp</dimen>
+    <dimen name="card_radius_lg">18dp</dimen>
+    <dimen name="card_radius_sm">10dp</dimen>
+    <dimen name="gap_lg">16dp</dimen>
+    <dimen name="gap_md">12dp</dimen>
+    <dimen name="gap_sm">8dp</dimen>
+    <dimen name="page_padding">16dp</dimen>
+    <dimen name="text_body">13sp</dimen>
+    <dimen name="text_caption">11sp</dimen>
+    <dimen name="text_micro">10sp</dimen>
+    <dimen name="text_title">20sp</dimen>
+    <string name="app_name">EtaMotion</string>
+    <string name="cancel">Batal</string>
+    <string name="confirm_stop">Hentikan lari dan simpan?</string>
+    <string name="greeting_afternoon">Selamat siang</string>
+    <string name="greeting_evening">Selamat malam</string>
+    <string name="greeting_morning">Selamat pagi</string>
+    <string name="kal">kal</string>
+    <string name="km">km</string>
+    <string name="langkah">langkah</string>
+    <string name="mnt">mnt</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_latihan">Latihan</string>
+    <string name="nav_lokasi">Lokasi</string>
+    <string name="nav_makanan">Makanan</string>
+    <string name="nav_tracking">Lari</string>
+    <string name="no">Buang</string>
+    <string name="no_history">Belum ada riwayat lari.\nMulai larimu sekarang!</string>
+    <string name="pref_height">Tinggi badan (cm)</string>
+    <string name="pref_height_default">165</string>
+    <string name="pref_name">Nama kamu</string>
+    <string name="pref_name_default">Pengguna EtaMotion</string>
+    <string name="pref_target">Target harian (km)</string>
+    <string name="pref_target_default">5</string>
+    <string name="pref_weight">Berat badan (kg)</string>
+    <string name="pref_weight_default">60</string>
+    <string name="save_run">Simpan Hasil</string>
+    <string name="saved_success">Hasil lari berhasil disimpan!</string>
+    <string name="start_run">Mulai Lari</string>
+    <string name="stop_run">Hentikan Lari</string>
+    <string name="streak_text">hari streak aktif!</string>
+    <string name="yes">Ya, Simpan</string>
+    <style name="BottomSheetDialogTheme" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/ModalBottomSheetDialogStyle</item>
+    </style>
+    <style name="BottomSheetShapeAppearance" parent="">
+        <item name="cornerSizeTopLeft">24dp</item>
+        <item name="cornerSizeTopRight">24dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+    <style name="CardStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="cardBackgroundColor">@color/bg_card_dark</item>
+        <item name="cardCornerRadius">22dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+    </style>
+    <style name="ChipStyle" parent="Widget.Material3.Chip.Filter">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="chipBackgroundColor">@color/bg_card_dark</item>
+        <item name="chipStrokeColor">@color/border_premium</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="shapeAppearanceOverlay">@style/RoundedChip</item>
+    </style>
+    <style name="ModalBottomSheetDialogStyle" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/bg_card_dark</item>
+        <item name="shapeAppearanceOverlay">@style/BottomSheetShapeAppearance</item>
+    </style>
+    <style name="PremiumButton" parent="Widget.Material3.Button">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="shapeAppearanceOverlay">@style/RoundedButton</item>
+        <item name="backgroundTint">@color/neon_orange</item>
+    </style>
+    <style name="PremiumCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/bg_card_dark</item>
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+    <style name="RoundedButton" parent="">
+        <item name="cornerSize">20dp</item>
+    </style>
+    <style name="RoundedChip" parent="">
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="Theme.EtaMotion" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/neon_orange</item>
+        <item name="colorPrimaryVariant">@color/accent_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/neon_orange</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/bg_card_dark</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:colorBackground">@color/bg_dark_premium</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/bg_dark_premium</item>
+        <item name="android:navigationBarColor">@color/bg_dark_premium</item>
+
+        
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    <style name="Theme.EtaMotion.Splash" parent="Theme.Design.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:statusBarColor">@color/bg_dark_premium</item>
+    </style>
+</resources>

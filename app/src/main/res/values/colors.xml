@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium Dark Theme - Gen Z Edition -->
+    <color name="bg_dark">#000000</color>
+    <color name="bg_card">#121212</color>
+    <color name="bg_card2">#1A1A1A</color>
+    <color name="bg_card3">#222222</color>
+    <color name="bg_card_elevated">#121212</color>
+    <color name="bg_dark_premium">#000000</color>
+    <color name="bg_card_dark">#121212</color>
+
+    <color name="accent">#FFB020</color>
+    <color name="accent_glow">#4DFFB020</color>
+    <color name="neon_orange">#FFB020</color>
+    <color name="neon_orange_glow">#4DFFB020</color>
+    <color name="accent_dark">#E69A00</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E8E93</color>
+    <color name="text_hint">#48484A</color>
+
+    <color name="neon_green">#34C759</color>
+    <color name="neon_blue">#007AFF</color>
+    <color name="neon_red">#FF3B30</color>
+
+    <color name="border_premium">#1C1C1E</color>
+    <color name="border_light">#2C2C2E</color>
+
+    <color name="glass_white">#1AFFFFFF</color>
+    <color name="glass_orange">#1AFFB020</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <color name="primary_orange">#FFB020</color>
+    <color name="primary_orange_dark">#E69A00</color>
+
+    <color name="red">#FF3B30</color>
+    <color name="green">#34C759</color>
+    <color name="blue">#007AFF</color>
+</resources>

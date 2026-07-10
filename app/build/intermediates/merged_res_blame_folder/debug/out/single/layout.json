@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-mergeDebugResources-45:\\layout\\item_lokasi.xml",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\item_lokasi.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-mergeDebugResources-45:\\layout\\item_history.xml",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\item_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-mergeDebugResources-45:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-mergeDebugResources-45:\\layout\\item_makanan.xml",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\item_makanan.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-mergeDebugResources-45:\\layout\\bottom_sheet_detail_lokasi.xml",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\bottom_sheet_detail_lokasi.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-mergeDebugResources-45:\\layout\\fragment_latihan.xml",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\fragment_latihan.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-mergeDebugResources-45:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-mergeDebugResources-45:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-mergeDebugResources-45:\\layout\\fragment_makanan.xml",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\fragment_makanan.xml"
+    },
+    {
+        "merged": "com.etamotion.app-mergeDebugResources-45:/layout/item_makanan.xml",
+        "source": "com.etamotion.app-main-48:/layout/item_makanan.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-mergeDebugResources-45:\\layout\\fragment_tracking.xml",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\fragment_tracking.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-mergeDebugResources-45:\\layout\\item_latihan.xml",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\item_latihan.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-mergeDebugResources-45:\\layout\\item_set_pill.xml",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\item_set_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-mergeDebugResources-45:\\layout\\fragment_lokasi.xml",
+        "source": "C:\\Users\\MSI i5\\.gradle\\daemon\\8.4\\com.etamotion.app-main-48:\\layout\\fragment_lokasi.xml"
+    }
+]

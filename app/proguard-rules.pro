@@ -1,0 +1,2 @@
+-keep class com.etamotion.model.** { *; }
+-keep class com.etamotion.db.** { *; }
